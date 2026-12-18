@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>أسماء الحزوري | معرض أعمال</title>
-<meta name="claude:search" content="Arabic portfolio website of Asmaa Alhazzouri, a beginner web developer and computer science student. It shows her HTML and CSS projects as a card gallery with screenshots, her role in each project, a skills section, a training story, and a contact section with a CV button. Light blue and mint design, right-to-left.">
+<meta name="claude:search" content="Arabic portfolio website of Asmaa Alhazzouri, a beginner web developer and computer science student who also designs educational videos. It shows her projects as a card gallery with screenshots, her role in each project, skills, a training story, and a contact section with a CV button. Sky blue, deep blue and coral design, right-to-left.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#12283a;--muted:#5b7388;--bg:#f4faff;--card:#fff;--line:#d6eaf8;--p:#1b7cc4;--p2:#14598f;--mint:#7fdcc4;--soft:#e4f3fd;--r:20px}
-@media (prefers-color-scheme:dark){:root{--ink:#eaf5fd;--muted:#9fb9cc;--bg:#0c1a26;--card:#12273a;--line:#223c52;--soft:#183148;--p:#6cc3f5;--p2:#a8dcf9}}
+:root{--ink:#0e2438;--muted:#556f86;--bg:#f2f9ff;--card:#fff;--line:#d3e8f7;--p:#1b7cc4;--p2:#10497a;--mint:#6fdcc0;--soft:#e2f2fd;--acc:#ff7a59;--acc2:#d9482a;--r:20px}
+@media (prefers-color-scheme:dark){:root{--ink:#eaf5fd;--muted:#9fb9cc;--bg:#0b1823;--card:#122639;--line:#223c52;--soft:#183148;--p:#6cc3f5;--p2:#a8dcf9;--acc:#ff9a80;--acc2:#ffb8a6}}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font-family:Tajawal,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;font-size:17px}
@@ -26,13 +26,14 @@ nav .in{max-width:1080px;margin:auto;padding:10px 18px;display:flex;align-items:
 nav b{font-weight:800;color:var(--p)}
 nav .links{display:flex;gap:16px;font-size:15px;overflow-x:auto}
 nav .links a{text-decoration:none;color:var(--muted);white-space:nowrap}
-nav .links a:hover{color:var(--p)}
+nav .links a:hover{color:var(--acc2)}
 </style>
 <nav><div class="in"><b>Prog Asmaa</b><div class="links"><a href="#about">عني</a><a href="#projects">مشاريعي</a><a href="#skills">مهاراتي</a><a href="#training">التدريب</a><a href="#contact">تواصل</a></div></div></nav>
 
 <style>
-.hero{background:linear-gradient(160deg,#1a78bf,#3da5e8 55%,#7fd0f7);color:#fff;padding:64px 18px 72px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;background:var(--mint);opacity:.18;inset-inline-start:-120px;bottom:-160px}
+.hero{background:linear-gradient(150deg,#0d4f8f,#2a96e2 52%,#74d3f4);color:#fff;padding:64px 18px 92px;position:relative;overflow:hidden;border-radius:0 0 44px 44px}
+.hero::after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;background:var(--mint);opacity:.2;inset-inline-start:-120px;bottom:-170px}
+.hero::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;border:44px solid rgba(255,255,255,.13);inset-inline-end:-100px;top:-130px}
 .hero .in{max-width:1080px;margin:auto;position:relative;z-index:1}
 .tag{display:inline-block;background:rgba(255,255,255,.25);color:#fff;padding:2px 14px;border-radius:99px;font-size:14px;font-weight:700}
 .hero h1{font-size:clamp(34px,7vw,58px);line-height:1.25;margin:14px 0 8px;font-weight:800}
@@ -40,8 +41,8 @@ nav .links a:hover{color:var(--p)}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:99px;border:2px solid transparent;font:700 16px Tajawal,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}
-.btn.main{background:var(--mint);color:#12332a}
-.btn.ghost{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
+.btn.main{background:var(--acc);color:#2a0d05}
+.btn.ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent}
 .stats{display:flex;gap:28px;margin-top:38px;flex-wrap:wrap}
 .stats div{font-size:14px;color:#e6f5ff}.stats strong{display:block;font-size:30px;color:#fff;line-height:1.2}
 </style>
@@ -55,8 +56,8 @@ nav .links a:hover{color:var(--p)}
 
 <style>
 section{max-width:1080px;margin:auto;padding:64px 18px 8px}
-h2{font-size:30px;font-weight:800;margin-bottom:6px}
-h2::after{content:"";display:block;width:46px;height:4px;border-radius:4px;background:var(--mint);margin-top:6px}
+h2{font-size:30px;font-weight:800;margin-bottom:6px;color:var(--p2)}
+h2::after{content:"";display:block;width:56px;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--acc),var(--mint));margin-top:6px}
 .lead{color:var(--muted);margin:12px 0 26px;max-width:640px}
 .about{display:grid;gap:20px;grid-template-columns:1.4fr 1fr}
 @media(max-width:760px){.about{grid-template-columns:1fr}}
@@ -76,32 +77,29 @@ h2::after{content:"";display:block;width:46px;height:4px;border-radius:4px;backg
 <style>
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .chip{font:700 15px Tajawal,sans-serif;padding:6px 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--muted);cursor:pointer}
-.chip[aria-pressed=true]{background:var(--p);border-color:var(--p);color:#fff}
+.chip[aria-pressed=true]{background:var(--p2);border-color:var(--p2);color:#fff}
 .grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
-.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(30,120,200,.18)}
-.shot{position:relative;aspect-ratio:16/10;background:var(--soft);overflow:hidden;border:0;padding:0;cursor:zoom-in;display:block;width:100%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;box-shadow:0 4px 18px rgba(30,120,200,.08)}
+.card::before{content:"";height:5px;background:linear-gradient(90deg,var(--p),var(--mint),var(--acc))}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(30,120,200,.2)}
+.shot{position:relative;aspect-ratio:16/10;background:var(--soft);overflow:hidden;border:0;border-bottom:1px solid var(--line);padding:0;cursor:zoom-in;display:block;width:100%}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:object-position 3.2s ease-in-out}
 .card:hover .shot img{object-position:bottom}
-.badge{position:absolute;inset-block-start:10px;inset-inline-start:10px;background:rgba(14,48,76,.78);color:#fff;font-size:13px;padding:1px 12px;border-radius:99px}
+.badge{position:absolute;inset-block-start:10px;inset-inline-start:10px;background:var(--acc);color:#2a0d05;font-size:13px;font-weight:700;padding:1px 12px;border-radius:99px}
 .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.body h3{font-size:20px;font-weight:800;line-height:1.5}
+.body h3{font-size:20px;font-weight:800;line-height:1.5;color:var(--p2)}
 .body p{color:var(--muted);font-size:15.5px;line-height:1.75}
-.role{background:var(--soft);border-radius:12px;padding:8px 12px;font-size:15px}
-.role b{color:var(--p)}
+.role{background:var(--soft);border-radius:12px;border-inline-start:4px solid var(--acc);padding:8px 12px;font-size:15px}
+.role b{color:var(--acc2)}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:13px;padding:0 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
-.shot.ph{cursor:default;display:flex;align-items:center;justify-content:center;font-size:64px;background:linear-gradient(140deg,#1a78bf,#5cc4f5 65%,#9be8d3)}
-.hero{border-radius:0 0 44px 44px;padding-bottom:92px}
-.card{box-shadow:0 4px 18px rgba(30,120,200,.08)}
-.card .shot{border-bottom:1px solid var(--line)}
-.body h3{color:var(--p2)}
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
 .acts{display:flex;gap:8px;margin-top:auto;padding-top:8px;flex-wrap:wrap}
 .acts .btn{padding:6px 16px;font-size:15px;border-width:1.5px}
 .acts .btn.a{background:var(--p);color:#fff}
 .acts .btn.b{border-color:var(--line);color:var(--ink);background:transparent}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media print{.reveal{opacity:1!important;transform:none!important}nav{position:static}.shot img{object-position:top!important}.card,.sk,.box{break-inside:avoid}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 <section id="projects">
 <h2>مشاريعي</h2>
@@ -115,7 +113,7 @@ h2::after{content:"";display:block;width:46px;height:4px;border-radius:4px;backg
 .sk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
 .sk b{display:flex;justify-content:space-between}
 .bar{height:8px;background:var(--soft);border-radius:8px;margin-top:10px;overflow:hidden}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--p),var(--mint));border-radius:8px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--p),var(--acc));border-radius:8px}
 </style>
 <section id="skills">
 <h2>مهاراتي</h2>
@@ -125,7 +123,7 @@ h2::after{content:"";display:block;width:46px;height:4px;border-radius:4px;backg
 
 <style>
 .story p{margin-bottom:12px}
-.quote{border-inline-start:4px solid var(--mint);padding:6px 16px;color:var(--muted);margin-top:16px}
+.quote{border-inline-start:4px solid var(--acc);padding:6px 16px;color:var(--muted);margin-top:16px}
 </style>
 <section id="training">
 <h2>تجربتي بالتدريب</h2>
@@ -142,9 +140,9 @@ h2::after{content:"";display:block;width:46px;height:4px;border-radius:4px;backg
 .ct small{color:var(--muted);display:block}
 .ct b{word-break:break-all;direction:ltr;unicode-bidi:plaintext;display:block}
 .ct.soon b{color:var(--muted);font-weight:500}
-a.ct:hover{border-color:var(--p)}
+a.ct:hover{border-color:var(--acc)}
 .cvrow{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
-.cvrow .btn{background:var(--p);color:#fff}
+.cvrow .btn{background:var(--acc);color:#2a0d05}
 .cvrow .btn.o{background:transparent;color:var(--ink);border-color:var(--line)}
 footer{text-align:center;color:var(--muted);padding:56px 18px 40px;font-size:15px}
 </style>
@@ -165,9 +163,9 @@ footer{text-align:center;color:var(--muted);padding:56px 18px 40px;font-size:15p
 .lb .stage{flex:1;overflow:auto;width:100%;max-width:980px;margin-top:10px;border-radius:12px;background:#fff}
 .lb .stage img{width:100%;display:block}
 .lb .nav{display:flex;gap:10px;margin-top:10px;align-items:center;color:#fff}
-.lb .nav button{background:var(--mint);border:0;border-radius:99px;padding:3px 18px;font:700 15px Tajawal,sans-serif;cursor:pointer}
-.cvm{background:#fff;color:#12283a;padding:26px;line-height:1.8;direction:rtl}
-.cvm h1{font-size:26px}.cvm h3{margin-top:14px;color:#14598f;border-bottom:2px solid #d6eaf8}
+.lb .nav button{background:var(--acc);border:0;border-radius:99px;padding:3px 18px;font:700 15px Tajawal,sans-serif;cursor:pointer;color:#2a0d05}
+.cvm{background:#fff;color:#0e2438;padding:26px;line-height:1.8;direction:rtl}
+.cvm h1{font-size:26px}.cvm h3{margin-top:14px;color:#10497a;border-bottom:2px solid #ff7a59}
 </style>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="عرض المشروع">
 <div class="top"><h4 id="lb-t"></h4><button class="x" id="lb-x">إغلاق ✕</button></div>
@@ -178,7 +176,6 @@ footer{text-align:center;color:var(--muted);padding:56px 18px 40px;font-size:15p
 <script>
 /* ===== عدّلي هون بياناتك الحقيقية، وكل شي بالصفحة بيتحدّث لحاله ===== */
 const CONFIG={
-  email:"",                 // مثال: asmaa@gmail.com
   linkedin:"",              // رابط حسابك على لينكدإن
   github:"",                // رابط حسابك على GitHub
   instagram:"https://www.instagram.com/thecreativecoder20",
@@ -247,7 +244,7 @@ function drawGrid(){const g=$("#grid");g.textContent="";PROJECTS.filter(p=>cur==
  if(has){shot.setAttribute("aria-label","عرض "+p.title);
  const im=mk("img");im.src=src(p.img[0]);im.alt="صورة من مشروع "+p.title;im.loading="lazy";shot.append(im);
  if(p.img.length>1)shot.append(mk("span","badge",p.img.length+" صفحات"));
- shot.onclick=()=>openLb(p)}else{shot.append(mk("span",0,p.ph||"💡"))}
+ shot.onclick=()=>openLb(p)}
  const b=mk("div","body");b.append(mk("h3",0,p.title),mk("p",0,p.desc));
  const r=mk("div","role");r.append(mk("b",0,"دوري: "),document.createTextNode(p.role));b.append(r);
  const t=mk("div","tags");p.tags.forEach(x=>t.append(mk("span",0,x)));b.append(t);
@@ -270,10 +267,10 @@ $("#lb-x").onclick=closeLb;$("#lb-p").onclick=()=>{I=(I-1+P.img.length)%P.img.le
 lb.addEventListener("click",e=>{if(e.target===lb)closeLb()});
 addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")closeLb();if(P&&P.img.length>1){if(e.key==="ArrowLeft")$("#lb-nx").click();if(e.key==="ArrowRight")$("#lb-p").click()}});
 
-setTimeout(reveal,0);
 /* التواصل */
 const C=[["LinkedIn",CONFIG.linkedin&&"عرض الملف الشخصي",CONFIG.linkedin,"أضيفي رابط حسابك"],["GitHub",CONFIG.github&&"عرض الحساب",CONFIG.github,"أضيفي رابط حسابك"],["Instagram","@thecreativecoder20",CONFIG.instagram]];
 C.forEach(([k,v,h,ph])=>{const ok=v&&h;const e=mk(ok?"a":"div","ct"+(ok?"":" soon"));if(ok){e.href=h;e.target="_blank";e.rel="noopener"}e.append(mk("small",0,k),mk("b",0,ok?v:(ph||"قريباً")));$("#contact-list").append(e)});
+setTimeout(reveal,0);
 
 /* السيرة الذاتية */
 function cvHtml(){const li=a=>a.map(x=>"<li>"+x+"</li>").join("");
